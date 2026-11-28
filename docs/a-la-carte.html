@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La petiote com' — À la carte</title>
+<meta name="description" content="La petiote com' — À la carte — La petiote com', communication et images pour les entreprises de l'Ain et de Saône-et-Loire.">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Inter+Tight:wght@700;800&amp;family=Caveat:wght@500;700&amp;family=Cormorant+Garamond:wght@500;600&amp;family=Allura&amp;family=JetBrains+Mono:wght@500&amp;display=swap">
+<style>
+body{margin:0;background:#F1ECDF}
+a{color:#6E0A24}a:hover{color:#4A0618}
+.nav-link{color:#2A1414;text-decoration:none;font-weight:500}
+.nav-link:hover{color:#6E0A24}
+.btn-main:hover{background:#4A0618 !important}
+.card-pack:hover{transform:translateY(-4px)}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes march{to{stroke-dashoffset:-32}}
+.float{animation:floaty 6s ease-in-out infinite}
+.f2{animation-delay:-1.5s}.f3{animation-delay:-3s}.f4{animation-delay:-4.5s}
+.ring{animation:spin 40s linear infinite}
+.flow{animation:march 1.8s linear infinite}
+@media (prefers-reduced-motion: reduce){.float,.ring,.flow{animation:none !important}}
+.reels{scrollbar-width:thin;scrollbar-color:#6E0A24 transparent}
+.reels::-webkit-scrollbar{height:6px}.reels::-webkit-scrollbar-thumb{background:#6E0A24;border-radius:3px}
+@media (max-width: 900px){
+  .split{grid-template-columns:minmax(0,1fr) !important}
+  .orbit{aspect-ratio:auto !important;display:flex !important;flex-direction:column;gap:20px}
+  .orbit .reason{position:static !important;width:auto !important}
+  .orbit .arrows{display:none !important}
+  .orbit .center{position:relative !important;left:auto !important;top:auto !important;margin:24px auto}
+}
+@media (max-width: 900px){
+  .g3,.g4{grid-template-columns:minmax(0,1fr) !important}
+  .tile{display:none !important}
+  .hero-title{font-size:38px !important}
+  .h2{font-size:32px !important}
+  .nav-links{display:none !important}
+}
+@media (min-width: 901px) and (max-width: 1100px){
+  .g4{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+}
+.dots-bg{background-image:linear-gradient(rgba(110,10,36,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(110,10,36,0.06) 1px,transparent 1px);background-size:28px 28px}
+.hl{background:linear-gradient(transparent 60%,#A9CBEB 60%,#A9CBEB 92%,transparent 92%);padding:0 6px;margin:0 -6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hl-light{background:linear-gradient(transparent 62%,rgba(169,203,235,0.55) 62%,rgba(169,203,235,0.55) 92%,transparent 92%);padding:0 6px;margin:0 -6px}
+.paper{box-shadow:0 1px 2px rgba(42,20,20,0.06),0 10px 24px rgba(42,20,20,0.08),0 28px 56px rgba(42,20,20,0.07)}
+.card-pack{transition:transform .25s ease, box-shadow .25s ease}
+.card-pack:hover{transform:rotate(0deg) translateY(-6px) !important;box-shadow:0 2px 4px rgba(42,20,20,0.08),0 18px 36px rgba(42,20,20,0.14) !important}
+.polaroid{transition:transform .25s ease}.polaroid:hover{transform:rotate(0deg) translateY(-6px) !important}
+.deco{position:absolute;pointer-events:none}
+@keyframes wobble{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+.wobble{animation:wobble 5s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.wobble{animation:none !important}}
+@media (max-width: 900px){.deco{display:none !important}}
+@keyframes defile2{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.marquee{animation:defile2 26s linear infinite}
+@media (prefers-reduced-motion: reduce){.marquee{animation:none !important}}
+.grain{position:relative}
+.grain::after{content:"";position:absolute;inset:0;background-image:url(images/grain.png);background-size:220px 220px;pointer-events:none;z-index:60;mix-blend-mode:multiply;opacity:.7}
+.shape-grain{background-image:url(images/grain.png);background-size:180px 180px;background-blend-mode:multiply}
+.folder{transition:transform .25s ease}.folder:hover{transform:translateY(-8px)}
+.peek{transition:transform .3s ease}.folder:hover .peek{transform:rotate(-1deg) translateY(-18px) !important}
+@keyframes swing{0%,100%{transform:rotate(3deg)}50%{transform:rotate(-3deg)}}
+.swing{transform-origin:50% 0;animation:swing 4.5s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.swing{animation:none !important}}
+@media (max-width: 900px){.g2{grid-template-columns:minmax(0,1fr) !important}}
+.rz-track{scrollbar-width:thin;scrollbar-color:#6E0A24 transparent}.rz-track::-webkit-scrollbar{height:6px}.rz-track::-webkit-scrollbar-thumb{background:#6E0A24;border-radius:3px}
+@media (max-width: 900px){.rz-item{width:260px !important}}
+</style>
+<style>
+details.faq summary{list-style:none;cursor:pointer}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq[open] .plus{transform:rotate(45deg)}
+.plus{transition:transform .2s ease}
+.note-card{transition:transform .25s ease}.note-card:hover{transform:rotate(0deg) translateY(-6px) !important}
+@media (max-width: 900px){.steps{flex-direction:column !important}.steps .dash{display:none !important}.g2p{grid-template-columns:minmax(0,1fr) !important}}
+.flip{perspective:1200px}.flip-in{position:relative;width:100%;height:100%;transition:transform .6s ease;transform-style:preserve-3d}.flip.is-on .flip-in{transform:rotateY(180deg)}.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:8px;display:flex;flex-direction:column;justify-content:center;gap:12px;padding:26px;box-sizing:border-box}.back{transform:rotateY(180deg)}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #2A1414; background: #F1ECDF; width: 100%; min-height: 100vh">
+
+<!-- EN-TÊTE -->
+<header style="position: relative; z-index: 5; background: #F1ECDF; box-shadow: 0 1px 0 rgba(110,10,36,0.10), 0 8px 24px rgba(42,20,20,0.05)">
+<div style="max-width: 1200px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<a href="index.html" aria-label="La petiote com', retour à l'accueil" style="display: flex"><img src="images/logo.png" alt="La petiote com'" style="height: 52px; width: auto"></a>
+<nav class="nav-links" aria-label="Navigation principale" style="display: flex; align-items: center; gap: 32px; font-size: 16px">
+<a class="nav-link" href="index.html#besoins">Vos besoins</a>
+<a class="nav-link" href="a-la-carte.html">À la carte</a>
+<a class="nav-link" href="a-propos.html">À propos</a>
+<a class="nav-link" href="contact.html">Contact</a>
+</nav>
+<a class="btn-main" href="contact.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 6px; position: relative; transform: rotate(-1.5deg); box-shadow: 4px 4px 0 rgba(42,20,20,0.18); background: #6E0A24; color: #FFFFFF; font-weight: 600; font-size: 16px; text-decoration: none"><span aria-hidden="true" style="position: absolute; top: -9px; left: 50%; margin-left: -24px; width: 48px; height: 16px; background: rgba(169,203,235,0.9); transform: rotate(-5deg)"></span>Prendre rendez-vous</a>
+</div>
+</header>
+
+<!-- À LA CARTE · INTRO -->
+<section style="position: relative; overflow: hidden; background: #F1ECDF; padding: 72px 32px 80px">
+<div style="max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center">
+<span style="display: flex; align-items: center; gap: 12px; width: 100%; max-width: 360px; justify-content: center"></span>
+<h1 class="hero-title" style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 60px; line-height: 1.04; letter-spacing: -0.02em; color: #6E0A24">Un besoin précis ?<br>C'est dans nos cordes.</h1>
+<p style="margin: 0; font-family: Caveat, cursive; font-size: 36px; font-weight: 700; line-height: 1; color: #6E0A24">petit projet, grand soin</p>
+<p style="margin: 0; max-width: 620px; font-size: 19px; line-height: 1.6">Pas besoin d'un accompagnement complet pour travailler ensemble. Un design, un flyer, une vidéo : dites-nous ce qu'il vous faut.</p>
+</div>
+</section>
+<div aria-hidden="true" style="background: #F1ECDF; line-height: 0"><svg viewBox="0 0 1440 60" preserveAspectRatio="none" style="display: block; width: 100%; height: 60px"><path d="M0 30 C 240 58, 480 4, 720 30 S 1200 58, 1440 26 L1440 60 L0 60 Z" fill="#DCE9F5"></path></svg></div>
+<!-- À LA CARTE · LA CARTE -->
+<section style="position: relative; overflow: hidden; background: #DCE9F5; padding: 96px 32px">
+<div style="position: relative; max-width: 860px; margin: 0 auto">
+<div style="position: relative; padding: 56px 64px 48px; background: #FFFFFF; transform: rotate(-0.6deg); box-shadow: 0 1px 2px rgba(42,20,20,0.06), 0 14px 30px rgba(42,20,20,0.12), 0 34px 70px rgba(42,20,20,0.10)">
+<svg aria-hidden="true" width="26" height="64" viewBox="0 0 26 64" style="position: absolute; top: -26px; left: 60px; transform: rotate(-6deg); z-index: 3; filter: drop-shadow(1px 2px 1px rgba(42,20,20,0.25))"><path d="M8 12 V48 a5 5 0 0 0 10 0 V9 a3.6 3.6 0 0 0 -7.2 0 V44" fill="none" stroke="#7C9CBF" stroke-width="2.6" stroke-linecap="round"></path></svg>
+<span aria-hidden="true" style="position: absolute; top: -10px; right: 70px; width: 64px; height: 20px; background: rgba(169,203,235,0.9); transform: rotate(5deg)"></span>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #7C9CBF">la petiote com' · menu du jour (et des autres jours)</span>
+<h2 class="h2" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: 52px; color: #6E0A24">La carte</h2>
+<span aria-hidden="true" style="width: 70px; height: 2px; background: #6E0A24; margin-top: 4px"></span>
+</div>
+<ul class="g2" style="list-style: none; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 56px">
+<li style="display: flex; flex-direction: column; gap: 6px; padding: 22px 0; border-bottom: 1px solid rgba(42,20,20,0.12)">
+<div style="display: flex; align-items: baseline; gap: 12px">
+<span style="font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: 24px; color: #2A1414; white-space: nowrap">Design graphique</span>
+<span aria-hidden="true" style="flex: 1; min-width: 30px; border-bottom: 2px dotted rgba(110,10,36,0.45); transform: translateY(-5px)"></span>
+<span style="font-size: 14px; font-weight: 600; color: #6E0A24; white-space: nowrap">dès […] €</span>
+</div>
+<span style="font-size: 16px; line-height: 1.5; color: #2A1414; opacity: 0.85">logo, identité visuelle, charte</span>
+</li><li style="display: flex; flex-direction: column; gap: 6px; padding: 22px 0; border-bottom: 1px solid rgba(42,20,20,0.12)">
+<div style="display: flex; align-items: baseline; gap: 12px">
+<span style="font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: 24px; color: #2A1414; white-space: nowrap">Print</span>
+<span aria-hidden="true" style="flex: 1; min-width: 30px; border-bottom: 2px dotted rgba(110,10,36,0.45); transform: translateY(-5px)"></span>
+<span style="font-size: 14px; font-weight: 600; color: #6E0A24; white-space: nowrap">dès […] €</span>
+</div>
+<span style="font-size: 16px; line-height: 1.5; color: #2A1414; opacity: 0.85">flyer, affiche, plaquette, carte de visite</span>
+</li><li style="display: flex; flex-direction: column; gap: 6px; padding: 22px 0; border-bottom: 1px solid rgba(42,20,20,0.12)">
+<div style="display: flex; align-items: baseline; gap: 12px">
+<span style="font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: 24px; color: #2A1414; white-space: nowrap">Réseaux sociaux</span>
+<span aria-hidden="true" style="flex: 1; min-width: 30px; border-bottom: 2px dotted rgba(110,10,36,0.45); transform: translateY(-5px)"></span>
+<span style="font-size: 14px; font-weight: 600; color: #6E0A24; white-space: nowrap">dès […] €</span>
+</div>
+<span style="font-size: 16px; line-height: 1.5; color: #2A1414; opacity: 0.85">templates, série de posts, audit express</span>
+</li><li style="display: flex; flex-direction: column; gap: 6px; padding: 22px 0; border-bottom: 1px solid rgba(42,20,20,0.12)">
+<div style="display: flex; align-items: baseline; gap: 12px"><span style="font-family: &quot;Inter Tight&quot;, sans-serif; font-weight: 800; font-size: 24px; color: rgb(42, 20, 20); white-space: nowrap">Vidéo</span><span aria-hidden="true" style="flex: 1 1 0%; min-width: 30px; border-bottom: 2px dotted rgba(110, 10, 36, 0.45); transform: translateY(-5px)"></span><span style="font-size: 14px; font-weight: 600; color: rgb(110, 10, 36); white-space: nowrap">dès 350€</span></div>
+<span style="font-size: 16px; line-height: 1.5; color: #2A1414; opacity: 0.85">reel, teaser, interview</span>
+</li><li style="display: flex; flex-direction: column; gap: 6px; padding: 22px 0; border-bottom: 1px solid rgba(42,20,20,0.12)">
+<div style="display: flex; align-items: baseline; gap: 12px">
+<span style="font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: 24px; color: #2A1414; white-space: nowrap">Web</span>
+<span aria-hidden="true" style="flex: 1; min-width: 30px; border-bottom: 2px dotted rgba(110,10,36,0.45); transform: translateY(-5px)"></span>
+<span style="font-size: 14px; font-weight: 600; color: #6E0A24; white-space: nowrap">dès […] €</span>
+</div>
+<span style="font-size: 16px; line-height: 1.5; color: #2A1414; opacity: 0.85">textes du site, SEO, mise à jour</span>
+</li><li style="display: flex; flex-direction: column; gap: 6px; padding: 22px 0; border-bottom: 1px solid rgba(42,20,20,0.12)">
+<div style="display: flex; align-items: baseline; gap: 12px">
+<span style="font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: 24px; color: #2A1414; white-space: nowrap">Dépannage</span>
+<span aria-hidden="true" style="flex: 1; min-width: 30px; border-bottom: 2px dotted rgba(110,10,36,0.45); transform: translateY(-5px)"></span>
+<span style="font-size: 14px; font-weight: 600; color: #6E0A24; white-space: nowrap">dès […] €</span>
+</div>
+<span style="font-size: 16px; line-height: 1.5; color: #2A1414; opacity: 0.85">un coup de main ponctuel</span>
+</li>
+</ul>
+<p style="margin: 28px 0 0; text-align: center; font-family: Caveat, cursive; font-size: 28px; font-weight: 700; color: #6E0A24">pas sur la carte ? Contactez-nous !</p>
+</div>
+<div class="deco" style="right: -60px; bottom: -40px; padding: 0; background: #6E0A24; border-radius: 4px; transform: rotate(8deg); box-shadow: 0 6px 14px rgba(42,20,20,0.18)"><div style="padding: 16px 20px; text-align: center; color: #FFFFFF"><span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #A9CBEB">devis</span><span style="display: block; font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: 26px">offert</span></div></div>
+</div>
+</section>
+<div aria-hidden="true" style="background: #DCE9F5; line-height: 0"><svg viewBox="0 0 1440 60" preserveAspectRatio="none" style="display: block; width: 100%; height: 60px"><path d="M0 26 C 300 2, 560 56, 860 30 S 1260 6, 1440 34 L1440 60 L0 60 Z" fill="#F1ECDF"></path></svg></div>
+<!-- À LA CARTE · COMMENT ÇA MARCHE -->
+<section style="position: relative; overflow: hidden; background: #F1ECDF; padding: 88px 32px">
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 48px">
+<h2 class="h2" style="margin: 0; text-align: center; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 44px; line-height: 1.1; letter-spacing: -0.01em; color: #6E0A24">Comment ça marche ?</h2>
+<div style="width: 100%; display: flex; flex-wrap: wrap; justify-content: center; gap: 28px"><div style="position: relative; flex: 1 1 220px; max-width: 250px; padding: 30px 24px 26px; border-radius: 6px; background: #FFFFFF; transform: rotate(-1.5deg); box-shadow: 0 1px 2px rgba(42,20,20,0.06), 0 10px 24px rgba(42,20,20,0.10); box-sizing: border-box">
+<span aria-hidden="true" style="position: absolute; top: -10px; left: 50%; margin-left: -32px; width: 64px; height: 20px; background: rgba(169,203,235,0.9); transform: rotate(-4deg)"></span>
+<span style="display: block; font-family: Caveat, cursive; font-size: 54px; font-weight: 700; line-height: 0.9; color: #6E0A24">1</span>
+<span style="display: block; margin-top: 8px; font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: 20px; color: #2A1414">Vous m'écrivez</span>
+<span style="display: block; margin-top: 6px; font-size: 15px; line-height: 1.5">Quelques lignes sur votre besoin, votre délai, vos envies.</span>
+</div><div style="position: relative; flex: 1 1 220px; max-width: 250px; padding: 30px 24px 26px; border-radius: 6px; background: #FFFFFF; transform: rotate(1deg); box-shadow: 0 1px 2px rgba(42,20,20,0.06), 0 10px 24px rgba(42,20,20,0.10); box-sizing: border-box">
+<span aria-hidden="true" style="position: absolute; top: -10px; left: 50%; margin-left: -32px; width: 64px; height: 20px; background: rgba(169,203,235,0.9); transform: rotate(-4deg)"></span>
+<span style="display: block; font-family: Caveat, cursive; font-size: 54px; font-weight: 700; line-height: 0.9; color: #6E0A24">2</span>
+<span style="display: block; margin-top: 8px; font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: 20px; color: #2A1414">On échange</span>
+<span style="display: block; margin-top: 6px; font-size: 15px; line-height: 1.5">Un premier rendez-vous gratuit pour bien cadrer le projet.</span>
+</div><div style="position: relative; flex: 1 1 220px; max-width: 250px; padding: 30px 24px 26px; border-radius: 6px; background: #FFFFFF; transform: rotate(-1deg); box-shadow: 0 1px 2px rgba(42,20,20,0.06), 0 10px 24px rgba(42,20,20,0.10); box-sizing: border-box">
+<span aria-hidden="true" style="position: absolute; top: -10px; left: 50%; margin-left: -32px; width: 64px; height: 20px; background: rgba(169,203,235,0.9); transform: rotate(-4deg)"></span>
+<span style="display: block; font-family: Caveat, cursive; font-size: 54px; font-weight: 700; line-height: 0.9; color: #6E0A24">3</span>
+<span style="display: block; margin-top: 8px; font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: 20px; color: #2A1414">Je vous envoie un devis</span>
+<span style="display: block; margin-top: 6px; font-size: 15px; line-height: 1.5">Clair, détaillé, sans mauvaise surprise.</span>
+</div><div style="position: relative; flex: 1 1 220px; max-width: 250px; padding: 30px 24px 26px; border-radius: 6px; background: #FFFFFF; transform: rotate(1.5deg); box-shadow: 0 1px 2px rgba(42,20,20,0.06), 0 10px 24px rgba(42,20,20,0.10); box-sizing: border-box">
+<span aria-hidden="true" style="position: absolute; top: -10px; left: 50%; margin-left: -32px; width: 64px; height: 20px; background: rgba(169,203,235,0.9); transform: rotate(-4deg)"></span>
+<span style="display: block; font-family: Caveat, cursive; font-size: 54px; font-weight: 700; line-height: 0.9; color: #6E0A24">4</span>
+<span style="display: block; margin-top: 8px; font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: 20px; color: #2A1414">C'est parti !</span>
+<span style="display: block; margin-top: 6px; font-size: 15px; line-height: 1.5">Je réalise, vous validez, je livre.</span>
+</div></div>
+</div>
+</section>
+<div aria-hidden="true" style="background: #F1ECDF; line-height: 0"><svg viewBox="0 0 1440 60" preserveAspectRatio="none" style="display: block; width: 100%; height: 60px"><path d="M0 28 C 260 56, 620 2, 900 30 S 1300 54, 1440 24 L1440 60 L0 60 Z" fill="#FFFFFF"></path></svg></div>
+<!-- À LA CARTE · MES RÉALISATIONS -->
+<section style="position: relative; overflow: hidden; background: #FFFFFF; padding: 80px 0 72px">
+<div style="max-width: 1160px; margin: 0 auto; padding: 0 32px; display: flex; align-items: flex-end; justify-content: space-between; gap: 24px">
+<h2 class="h2" style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 44px; line-height: 1.1; letter-spacing: -0.01em; color: #6E0A24">Mes réalisations</h2>
+<span style="font-family: Caveat, cursive; font-size: 28px; color: #6E0A24">glissez →</span>
+</div>
+<div class="rz-track" style="margin-top: 32px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; padding-bottom: 20px">
+<div style="display: flex; gap: 24px; width: max-content; padding: 0 max(32px, calc((100vw - 1160px) / 2 + 32px))">
+<figure class="rz-item" style="flex: none; width: 320px; margin: 0; scroll-snap-align: start">
+<div role="img" aria-label="Emplacement photo de réalisation" style="aspect-ratio: 4 / 5; border-radius: 6px; background: #DCE9F5; display: flex; align-items: center; justify-content: center"><span style="font-family: Caveat, cursive; font-size: 26px; font-weight: 700; color: #6E0A24">photo</span></div>
+<figcaption style="margin-top: 12px; font-size: 15px; font-weight: 600; color: #2A1414">[Client] · identité visuelle</figcaption>
+</figure><figure class="rz-item" style="flex: none; width: 320px; margin: 0; scroll-snap-align: start">
+<div role="img" aria-label="Emplacement photo de réalisation" style="aspect-ratio: 4 / 5; border-radius: 6px; background: #DCE9F5; display: flex; align-items: center; justify-content: center"><span style="font-family: Caveat, cursive; font-size: 26px; font-weight: 700; color: #6E0A24">photo</span></div>
+<figcaption style="margin-top: 12px; font-size: 15px; font-weight: 600; color: #2A1414">[Client] · affiche d'événement</figcaption>
+</figure><figure class="rz-item" style="flex: none; width: 320px; margin: 0; scroll-snap-align: start">
+<div role="img" aria-label="Emplacement photo de réalisation" style="aspect-ratio: 4 / 5; border-radius: 6px; background: #DCE9F5; display: flex; align-items: center; justify-content: center"><span style="font-family: Caveat, cursive; font-size: 26px; font-weight: 700; color: #6E0A24">photo</span></div>
+<figcaption style="margin-top: 12px; font-size: 15px; font-weight: 600; color: #2A1414">[Client] · série de posts</figcaption>
+</figure><figure class="rz-item" style="flex: none; width: 320px; margin: 0; scroll-snap-align: start">
+<div role="img" aria-label="Emplacement photo de réalisation" style="aspect-ratio: 4 / 5; border-radius: 6px; background: #DCE9F5; display: flex; align-items: center; justify-content: center"><span style="font-family: Caveat, cursive; font-size: 26px; font-weight: 700; color: #6E0A24">photo</span></div>
+<figcaption style="margin-top: 12px; font-size: 15px; font-weight: 600; color: #2A1414">[Client] · reel</figcaption>
+</figure><figure class="rz-item" style="flex: none; width: 320px; margin: 0; scroll-snap-align: start">
+<div role="img" aria-label="Emplacement photo de réalisation" style="aspect-ratio: 4 / 5; border-radius: 6px; background: #DCE9F5; display: flex; align-items: center; justify-content: center"><span style="font-family: Caveat, cursive; font-size: 26px; font-weight: 700; color: #6E0A24">photo</span></div>
+<figcaption style="margin-top: 12px; font-size: 15px; font-weight: 600; color: #2A1414">[Client] · plaquette</figcaption>
+</figure><figure class="rz-item" style="flex: none; width: 320px; margin: 0; scroll-snap-align: start">
+<div role="img" aria-label="Emplacement photo de réalisation" style="aspect-ratio: 4 / 5; border-radius: 6px; background: #DCE9F5; display: flex; align-items: center; justify-content: center"><span style="font-family: Caveat, cursive; font-size: 26px; font-weight: 700; color: #6E0A24">photo</span></div>
+<figcaption style="margin-top: 12px; font-size: 15px; font-weight: 600; color: #2A1414">[Client] · photos produits</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<div aria-hidden="true" style="background: #FFFFFF; line-height: 0"><svg viewBox="0 0 1440 60" preserveAspectRatio="none" style="display: block; width: 100%; height: 60px"><path d="M0 34 C 200 6, 520 54, 760 28 S 1180 4, 1440 30 L1440 60 L0 60 Z" fill="#6E0A24"></path></svg></div>
+<!-- À LA CARTE · DEVIS -->
+<section style="position: relative; overflow: hidden; background: #6E0A24; padding: 88px 32px">
+<div style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center; color: #F1ECDF">
+<h2 class="h2" style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 40px; line-height: 1.15; color: #FFFFFF">Parlons de votre projet</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">Chaque demande fait l'objet d'un devis après un premier échange gratuit.</p>
+<div style="margin-top: 8px"><a href="contact.html" style="position: relative; display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 6px; background: #A9CBEB; color: #6E0A24; font-weight: 700; font-size: 17px; text-decoration: none; transform: rotate(-1.5deg); box-shadow: 4px 4px 0 rgba(0,0,0,0.22)"><span aria-hidden="true" style="position: absolute; top: -9px; left: 50%; margin-left: -24px; width: 48px; height: 16px; background: rgba(241,236,223,0.95); transform: rotate(-5deg)"></span>Demander un devis</a></div>
+<p style="margin: 28px 0 0; font-family: Caveat, cursive; font-size: 28px; font-weight: 700; color: #A9CBEB">besoin d'un accompagnement plus complet ?</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px"><a href="pack-strategie.html" style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border-radius: 6px; border: 2px solid rgba(241,236,223,0.55); color: #F1ECDF; font-weight: 600; font-size: 16px; text-decoration: none"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.12em; color: #A9CBEB">PACK</span>Stratégie et mise en place</a><a href="pack-deleguer.html" style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border-radius: 6px; border: 2px solid rgba(241,236,223,0.55); color: #F1ECDF; font-weight: 600; font-size: 16px; text-decoration: none"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.12em; color: #A9CBEB">PACK</span>Déléguer</a><a href="pack-images.html" style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border-radius: 6px; border: 2px solid rgba(241,236,223,0.55); color: #F1ECDF; font-weight: 600; font-size: 16px; text-decoration: none"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.12em; color: #A9CBEB">PACK</span>Mettre en images</a></div>
+</div>
+</section>
+<!-- PIED DE PAGE -->
+<footer style="background: #2A1414; padding: 56px 32px; color: #F1ECDF">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 40px">
+<img src="images/logo-clair.png" alt="La petiote com'" style="height: 72px; width: auto">
+<nav aria-label="Pied de page" style="display: flex; flex-direction: column; gap: 10px; font-size: 15px">
+<a href="index.html#besoins" style="color: #F1ECDF; text-decoration: none">Vos besoins</a>
+<a href="a-la-carte.html" style="color: #F1ECDF; text-decoration: none">À la carte</a>
+<a href="a-propos.html" style="color: #F1ECDF; text-decoration: none">À propos</a>
+<a href="contact.html" style="color: #F1ECDF; text-decoration: none">Contact</a>
+</nav>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px">
+<span>[e-mail] · [téléphone]</span>
+<span>[Instagram] · [LinkedIn]</span>
+<span>Ain · Saône-et-Loire</span>
+</div>
+</div>
+<div style="max-width: 1200px; margin: 40px auto 0; padding-top: 24px; border-top: 1px solid rgba(241,236,223,0.2); font-size: 13px; color: rgba(241,236,223,0.75)">© 2027 La petiote com' · Mentions légales</div>
+</footer>
+
+</div>
+<script src="site.js"></script>
+</body>
+</html>
