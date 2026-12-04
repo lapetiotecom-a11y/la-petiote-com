@@ -1,0 +1,11 @@
+/* Styles communs à toutes les pages */
+
+/* Typographie : titres en Helvetica, texte courant en Poppins */
+h1, h2, h3 { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+body, button, input, select, textarea { font-family: Poppins, sans-serif; }
+
+/* Icônes réseaux sociaux du pied de page */
+.reseaux { display: flex; align-items: center; gap: 16px; }
+.reseaux a { display: inline-flex; color: #F1ECDF; opacity: 0.85; transition: opacity .2s ease, color .2s ease; }
+.reseaux a:hover, .reseaux a:focus-visible { opacity: 1; color: #A9CBEB; }
+.reseaux svg { width: 24px; height: 24px; display: block; }
