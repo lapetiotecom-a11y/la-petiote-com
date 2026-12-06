@@ -16,6 +16,61 @@ document.querySelectorAll("[data-reseau]").forEach(function (a) {
   if (url) a.href = url;
 });
 
+// Menu déroulant « Les services » : survol sur ordinateur, clic/toucher partout, Échap pour fermer.
+document.querySelectorAll(".menu-deroulant").forEach(function (menu) {
+  var bouton = menu.querySelector(".menu-bouton");
+  var parSurvol = false;
+  var survol = window.matchMedia("(hover: hover)").matches;
+
+  function ouvrir(etat) {
+    menu.classList.toggle("ouvert", etat);
+    bouton.setAttribute("aria-expanded", etat ? "true" : "false");
+  }
+
+  bouton.addEventListener("click", function () {
+    if (parSurvol) { parSurvol = false; ouvrir(true); return; }
+    ouvrir(!menu.classList.contains("ouvert"));
+  });
+  if (survol) {
+    menu.addEventListener("mouseenter", function () {
+      if (!menu.classList.contains("ouvert")) { parSurvol = true; ouvrir(true); }
+    });
+    menu.addEventListener("mouseleave", function () { parSurvol = false; ouvrir(false); });
+  }
+  menu.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && menu.classList.contains("ouvert")) {
+      ouvrir(false);
+      bouton.focus();
+    }
+  });
+  menu.addEventListener("focusout", function (e) {
+    if (!menu.contains(e.relatedTarget)) ouvrir(false);
+  });
+  document.addEventListener("click", function (e) {
+    if (!menu.contains(e.target)) ouvrir(false);
+  });
+});
+
+// Galerie photos : on peut aussi la faire glisser à la souris.
+document.querySelectorAll(".galerie").forEach(function (g) {
+  var depart = null, scrollDepart = 0;
+  g.addEventListener("pointerdown", function (e) {
+    if (e.pointerType !== "mouse") return;
+    depart = e.clientX; scrollDepart = g.scrollLeft;
+  });
+  window.addEventListener("pointermove", function (e) {
+    if (depart === null) return;
+    var dx = e.clientX - depart;
+    if (Math.abs(dx) > 3) g.classList.add("glisse");
+    g.scrollLeft = scrollDepart - dx;
+  });
+  window.addEventListener("pointerup", function () {
+    if (depart === null) return;
+    depart = null;
+    g.classList.remove("glisse"); // l'accroche (scroll-snap) reprend la main
+  });
+});
+
 // Cartes « Vous vous reconnaissez si… » : un clic retourne la carte.
 document.querySelectorAll("button.flip").forEach(function (btn) {
   btn.addEventListener("click", function () {

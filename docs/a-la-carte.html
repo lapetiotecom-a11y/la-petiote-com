@@ -36,9 +36,8 @@ a{color:#6E0A24}a:hover{color:#4A0618}
 @media (max-width: 900px){
   .g3,.g4{grid-template-columns:minmax(0,1fr) !important}
   .tile{display:none !important}
-  .hero-title{font-size:38px !important}
-  .h2{font-size:32px !important}
-  .nav-links{display:none !important}
+  .hero-title{font-size:28px !important}
+  .h2{font-size:28px !important}
 }
 @media (min-width: 901px) and (max-width: 1100px){
   .g4{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
@@ -88,7 +87,14 @@ details.faq[open] .plus{transform:rotate(45deg)}
 <div style="max-width: 1200px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
 <a href="index.html" aria-label="La petiote com', retour à l'accueil" style="display: flex"><img src="images/logo.png" alt="La petiote com'" style="height: 52px; width: auto"></a>
 <nav class="nav-links" aria-label="Navigation principale" style="display: flex; align-items: center; gap: 32px; font-size: 16px">
-<a class="nav-link" href="index.html#besoins">Vos besoins</a>
+<div class="menu-deroulant">
+<button type="button" class="nav-link menu-bouton" aria-expanded="false" aria-controls="menu-services">Les services <svg class="chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<ul class="sous-menu" id="menu-services">
+<li><a href="pack-strategie.html">Stratégie et mise en place</a></li>
+<li><a href="pack-deleguer.html">Déléguer</a></li>
+<li><a href="pack-images.html">Mettre en images</a></li>
+</ul>
+</div>
 <a class="nav-link" href="a-la-carte.html">À la carte</a>
 <a class="nav-link" href="a-propos.html">À propos</a>
 <a class="nav-link" href="contact.html">Contact</a>
@@ -101,9 +107,9 @@ details.faq[open] .plus{transform:rotate(45deg)}
 <section style="position: relative; overflow: hidden; background: #F1ECDF; padding: 72px 32px 80px">
 <div style="max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center">
 <span style="display: flex; align-items: center; gap: 12px; width: 100%; max-width: 360px; justify-content: center"></span>
-<h1 class="hero-title" style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 40px; line-height: 1.04; letter-spacing: -0.02em; color: #6E0A24">Un besoin précis ?<br>C'est dans nos cordes.</h1>
+<h1 class="hero-title" style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 35px; line-height: 1.04; letter-spacing: -0.02em; color: #6E0A24">Un besoin précis ?<br>C'est dans nos cordes.</h1>
 <p style="margin: 0; font-family: Caveat, cursive; font-size: 36px; font-weight: 700; line-height: 1; color: #6E0A24">petit projet, grand soin</p>
-<p style="margin: 0; max-width: 620px; font-size: 13px; line-height: 1.6">Pas besoin d'un accompagnement complet pour travailler ensemble. Un design, un flyer, une vidéo : dites-nous ce qu'il vous faut.</p>
+<p style="margin: 0; max-width: 620px; font-size: 15px; line-height: 1.6">Pas besoin d'un accompagnement complet pour travailler ensemble. Un design, un flyer, une vidéo : dites-nous ce qu'il vous faut.</p>
 </div>
 </section>
 <div aria-hidden="true" style="background: #F1ECDF; line-height: 0"><svg viewBox="0 0 1440 60" preserveAspectRatio="none" style="display: block; width: 100%; height: 60px"><path d="M0 30 C 240 58, 480 4, 720 30 S 1200 58, 1440 26 L1440 60 L0 60 Z" fill="#DCE9F5"></path></svg></div>
@@ -115,48 +121,74 @@ details.faq[open] .plus{transform:rotate(45deg)}
 <span aria-hidden="true" style="position: absolute; top: -10px; right: 70px; width: 64px; height: 20px; background: rgba(169,203,235,0.9); transform: rotate(5deg)"></span>
 <div style="display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #7C9CBF">la petiote com' · menu du jour (et des autres jours)</span>
-<h2 class="h2" style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 40px; color: #6E0A24">La carte</h2>
+<h2 class="h2" style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 35px; color: #6E0A24">La carte</h2>
 <span aria-hidden="true" style="width: 70px; height: 2px; background: #6E0A24; margin-top: 4px"></span>
 </div>
 <ul class="g2" style="list-style: none; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 56px">
 <li style="display: flex; flex-direction: column; gap: 6px; padding: 22px 0; border-bottom: 1px solid rgba(42,20,20,0.12)">
 <div style="display: flex; align-items: baseline; gap: 12px">
-<span style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 24px; color: #2A1414; white-space: nowrap">Design graphique</span>
+<span style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 24px; line-height: 1.15; color: #2A1414">Mini coup de boost</span>
 <span aria-hidden="true" style="flex: 1; min-width: 30px; border-bottom: 2px dotted rgba(110,10,36,0.45); transform: translateY(-5px)"></span>
-<span style="font-size: 14px; font-weight: 600; color: #6E0A24; white-space: nowrap">dès […] €</span>
+<span style="font-size: 14px; font-weight: 600; color: #6E0A24; white-space: nowrap">200 € + livrables</span>
 </div>
-<span style="font-size: 13px; line-height: 1.5; color: #2A1414; opacity: 0.85">logo, identité visuelle, charte</span>
+<span style="font-size: 15px; line-height: 1.5; color: #2A1414; opacity: 0.85">Rendez-vous stratégique (1 h 30)</span>
 </li><li style="display: flex; flex-direction: column; gap: 6px; padding: 22px 0; border-bottom: 1px solid rgba(42,20,20,0.12)">
 <div style="display: flex; align-items: baseline; gap: 12px">
-<span style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 24px; color: #2A1414; white-space: nowrap">Print</span>
+<span style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 24px; line-height: 1.15; color: #2A1414">Création de marque</span>
 <span aria-hidden="true" style="flex: 1; min-width: 30px; border-bottom: 2px dotted rgba(110,10,36,0.45); transform: translateY(-5px)"></span>
-<span style="font-size: 14px; font-weight: 600; color: #6E0A24; white-space: nowrap">dès […] €</span>
+<span style="font-size: 14px; font-weight: 600; color: #6E0A24; white-space: nowrap">à partir de 800 €</span>
 </div>
-<span style="font-size: 13px; line-height: 1.5; color: #2A1414; opacity: 0.85">flyer, affiche, plaquette, carte de visite</span>
+<span style="font-size: 15px; line-height: 1.5; color: #2A1414; opacity: 0.85">Identité visuelle, logo, charte</span>
 </li><li style="display: flex; flex-direction: column; gap: 6px; padding: 22px 0; border-bottom: 1px solid rgba(42,20,20,0.12)">
 <div style="display: flex; align-items: baseline; gap: 12px">
-<span style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 24px; color: #2A1414; white-space: nowrap">Réseaux sociaux</span>
+<span style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 24px; line-height: 1.15; color: #2A1414">Réseaux sociaux</span>
 <span aria-hidden="true" style="flex: 1; min-width: 30px; border-bottom: 2px dotted rgba(110,10,36,0.45); transform: translateY(-5px)"></span>
-<span style="font-size: 14px; font-weight: 600; color: #6E0A24; white-space: nowrap">dès […] €</span>
+<span style="font-size: 14px; font-weight: 600; color: #6E0A24; white-space: nowrap">dès 150 €</span>
 </div>
-<span style="font-size: 13px; line-height: 1.5; color: #2A1414; opacity: 0.85">templates, série de posts, audit express</span>
-</li><li style="display: flex; flex-direction: column; gap: 6px; padding: 22px 0; border-bottom: 1px solid rgba(42,20,20,0.12)">
-<div style="display: flex; align-items: baseline; gap: 12px"><span style="font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-weight: 800; font-size: 24px; color: rgb(42, 20, 20); white-space: nowrap">Vidéo</span><span aria-hidden="true" style="flex: 1 1 0%; min-width: 30px; border-bottom: 2px dotted rgba(110, 10, 36, 0.45); transform: translateY(-5px)"></span><span style="font-size: 14px; font-weight: 600; color: rgb(110, 10, 36); white-space: nowrap">dès 350€</span></div>
-<span style="font-size: 13px; line-height: 1.5; color: #2A1414; opacity: 0.85">reel, teaser, interview</span>
+<span style="font-size: 15px; line-height: 1.5; color: #2A1414; opacity: 0.85">Reel (rushes fournis) : 400 à 600 €</span>
+<span style="font-size: 15px; line-height: 1.5; color: #2A1414; opacity: 0.85">Template, audit express : 150 à 250 €</span>
 </li><li style="display: flex; flex-direction: column; gap: 6px; padding: 22px 0; border-bottom: 1px solid rgba(42,20,20,0.12)">
 <div style="display: flex; align-items: baseline; gap: 12px">
-<span style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 24px; color: #2A1414; white-space: nowrap">Web</span>
+<span style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 24px; line-height: 1.15; color: #2A1414">Vidéo</span>
 <span aria-hidden="true" style="flex: 1; min-width: 30px; border-bottom: 2px dotted rgba(110,10,36,0.45); transform: translateY(-5px)"></span>
-<span style="font-size: 14px; font-weight: 600; color: #6E0A24; white-space: nowrap">dès […] €</span>
+<span style="font-size: 14px; font-weight: 600; color: #6E0A24; white-space: nowrap">650 €</span>
 </div>
-<span style="font-size: 13px; line-height: 1.5; color: #2A1414; opacity: 0.85">textes du site, SEO, mise à jour</span>
+<span style="font-size: 15px; line-height: 1.5; color: #2A1414; opacity: 0.85">Reels tendance, teasing, interview ou UGC (3 vidéos clés en main)</span>
 </li><li style="display: flex; flex-direction: column; gap: 6px; padding: 22px 0; border-bottom: 1px solid rgba(42,20,20,0.12)">
 <div style="display: flex; align-items: baseline; gap: 12px">
-<span style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 24px; color: #2A1414; white-space: nowrap">Dépannage</span>
+<span style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 24px; line-height: 1.15; color: #2A1414">Print</span>
 <span aria-hidden="true" style="flex: 1; min-width: 30px; border-bottom: 2px dotted rgba(110,10,36,0.45); transform: translateY(-5px)"></span>
-<span style="font-size: 14px; font-weight: 600; color: #6E0A24; white-space: nowrap">dès […] €</span>
+<span style="font-size: 14px; font-weight: 600; color: #6E0A24; white-space: nowrap">250 à 400 € par format</span>
 </div>
-<span style="font-size: 13px; line-height: 1.5; color: #2A1414; opacity: 0.85">un coup de main ponctuel</span>
+<span style="font-size: 15px; line-height: 1.5; color: #2A1414; opacity: 0.85">Carte de visite, flyer, carte de vœux, plaquette</span>
+</li><li style="display: flex; flex-direction: column; gap: 6px; padding: 22px 0; border-bottom: 1px solid rgba(42,20,20,0.12)">
+<div style="display: flex; align-items: baseline; gap: 12px">
+<span style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 24px; line-height: 1.15; color: #2A1414">Web</span>
+<span aria-hidden="true" style="flex: 1; min-width: 30px; border-bottom: 2px dotted rgba(110,10,36,0.45); transform: translateY(-5px)"></span>
+<span style="font-size: 14px; font-weight: 600; color: #6E0A24; white-space: nowrap">250 à 400 €</span>
+</div>
+<span style="font-size: 15px; line-height: 1.5; color: #2A1414; opacity: 0.85">Article SEO</span>
+</li><li style="display: flex; flex-direction: column; gap: 6px; padding: 22px 0; border-bottom: 1px solid rgba(42,20,20,0.12)">
+<div style="display: flex; align-items: baseline; gap: 12px">
+<span style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 24px; line-height: 1.15; color: #2A1414">Création</span>
+<span aria-hidden="true" style="flex: 1; min-width: 30px; border-bottom: 2px dotted rgba(110,10,36,0.45); transform: translateY(-5px)"></span>
+<span style="font-size: 14px; font-weight: 600; color: #6E0A24; white-space: nowrap">150 à 300 €</span>
+</div>
+<span style="font-size: 15px; line-height: 1.5; color: #2A1414; opacity: 0.85">Illustration à la main</span>
+</li><li style="display: flex; flex-direction: column; gap: 6px; padding: 22px 0; border-bottom: 1px solid rgba(42,20,20,0.12)">
+<div style="display: flex; align-items: baseline; gap: 12px">
+<span style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 24px; line-height: 1.15; color: #2A1414">Création de stand</span>
+<span aria-hidden="true" style="flex: 1; min-width: 30px; border-bottom: 2px dotted rgba(110,10,36,0.45); transform: translateY(-5px)"></span>
+<span style="font-size: 14px; font-weight: 600; color: #6E0A24; white-space: nowrap">400 €</span>
+</div>
+
+</li><li style="display: flex; flex-direction: column; gap: 6px; padding: 22px 0; border-bottom: 1px solid rgba(42,20,20,0.12); grid-column: 1 / -1">
+<div style="display: flex; align-items: baseline; gap: 12px">
+<span style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 24px; line-height: 1.15; color: #2A1414">Dépannage ponctuel</span>
+<span aria-hidden="true" style="flex: 1; min-width: 30px; border-bottom: 2px dotted rgba(110,10,36,0.45); transform: translateY(-5px)"></span>
+<span style="font-size: 14px; font-weight: 600; color: #6E0A24; white-space: nowrap">650 € la journée</span>
+</div>
+<span style="font-size: 15px; line-height: 1.5; color: #2A1414; opacity: 0.85">Un coup de main à la journée (8 h)</span>
 </li>
 </ul>
 <p style="margin: 28px 0 0; text-align: center; font-family: Caveat, cursive; font-size: 28px; font-weight: 700; color: #6E0A24">pas sur la carte ? Contactez-nous !</p>
@@ -166,29 +198,29 @@ details.faq[open] .plus{transform:rotate(45deg)}
 </section>
 <div aria-hidden="true" style="background: #DCE9F5; line-height: 0"><svg viewBox="0 0 1440 60" preserveAspectRatio="none" style="display: block; width: 100%; height: 60px"><path d="M0 26 C 300 2, 560 56, 860 30 S 1260 6, 1440 34 L1440 60 L0 60 Z" fill="#F1ECDF"></path></svg></div>
 <!-- À LA CARTE · COMMENT ÇA MARCHE -->
-<section style="position: relative; overflow: hidden; background: #F1ECDF; padding: 88px 32px">
-<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 48px">
-<h2 class="h2" style="margin: 0; text-align: center; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 40px; line-height: 1.1; letter-spacing: -0.01em; color: #6E0A24">Comment ça marche ?</h2>
+<section style="position: relative; overflow: hidden; background: #F1ECDF; padding: 56px 32px">
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 30px">
+<h2 class="h2" style="margin: 0; text-align: center; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 35px; line-height: 1.1; letter-spacing: -0.01em; color: #6E0A24">Comment ça marche ?</h2>
 <div style="width: 100%; display: flex; flex-wrap: wrap; justify-content: center; gap: 28px"><div style="position: relative; flex: 1 1 220px; max-width: 250px; padding: 30px 24px 26px; border-radius: 6px; background: #FFFFFF; transform: rotate(-1.5deg); box-shadow: 0 1px 2px rgba(42,20,20,0.06), 0 10px 24px rgba(42,20,20,0.10); box-sizing: border-box">
 <span aria-hidden="true" style="position: absolute; top: -10px; left: 50%; margin-left: -32px; width: 64px; height: 20px; background: rgba(169,203,235,0.9); transform: rotate(-4deg)"></span>
 <span style="display: block; font-family: Caveat, cursive; font-size: 54px; font-weight: 700; line-height: 0.9; color: #6E0A24">1</span>
 <span style="display: block; margin-top: 8px; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 20px; color: #2A1414">Vous m'écrivez</span>
-<span style="display: block; margin-top: 6px; font-size: 13px; line-height: 1.5">Quelques lignes sur votre besoin, votre délai, vos envies.</span>
+<span style="display: block; margin-top: 6px; font-size: 15px; line-height: 1.5">Quelques lignes sur votre besoin, votre délai, vos envies.</span>
 </div><div style="position: relative; flex: 1 1 220px; max-width: 250px; padding: 30px 24px 26px; border-radius: 6px; background: #FFFFFF; transform: rotate(1deg); box-shadow: 0 1px 2px rgba(42,20,20,0.06), 0 10px 24px rgba(42,20,20,0.10); box-sizing: border-box">
 <span aria-hidden="true" style="position: absolute; top: -10px; left: 50%; margin-left: -32px; width: 64px; height: 20px; background: rgba(169,203,235,0.9); transform: rotate(-4deg)"></span>
 <span style="display: block; font-family: Caveat, cursive; font-size: 54px; font-weight: 700; line-height: 0.9; color: #6E0A24">2</span>
 <span style="display: block; margin-top: 8px; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 20px; color: #2A1414">On échange</span>
-<span style="display: block; margin-top: 6px; font-size: 13px; line-height: 1.5">Un premier rendez-vous gratuit pour bien cadrer le projet.</span>
+<span style="display: block; margin-top: 6px; font-size: 15px; line-height: 1.5">Un premier rendez-vous gratuit pour bien cadrer le projet.</span>
 </div><div style="position: relative; flex: 1 1 220px; max-width: 250px; padding: 30px 24px 26px; border-radius: 6px; background: #FFFFFF; transform: rotate(-1deg); box-shadow: 0 1px 2px rgba(42,20,20,0.06), 0 10px 24px rgba(42,20,20,0.10); box-sizing: border-box">
 <span aria-hidden="true" style="position: absolute; top: -10px; left: 50%; margin-left: -32px; width: 64px; height: 20px; background: rgba(169,203,235,0.9); transform: rotate(-4deg)"></span>
 <span style="display: block; font-family: Caveat, cursive; font-size: 54px; font-weight: 700; line-height: 0.9; color: #6E0A24">3</span>
 <span style="display: block; margin-top: 8px; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 20px; color: #2A1414">Je vous envoie un devis</span>
-<span style="display: block; margin-top: 6px; font-size: 13px; line-height: 1.5">Clair, détaillé, sans mauvaise surprise.</span>
+<span style="display: block; margin-top: 6px; font-size: 15px; line-height: 1.5">Clair, détaillé, sans mauvaise surprise.</span>
 </div><div style="position: relative; flex: 1 1 220px; max-width: 250px; padding: 30px 24px 26px; border-radius: 6px; background: #FFFFFF; transform: rotate(1.5deg); box-shadow: 0 1px 2px rgba(42,20,20,0.06), 0 10px 24px rgba(42,20,20,0.10); box-sizing: border-box">
 <span aria-hidden="true" style="position: absolute; top: -10px; left: 50%; margin-left: -32px; width: 64px; height: 20px; background: rgba(169,203,235,0.9); transform: rotate(-4deg)"></span>
 <span style="display: block; font-family: Caveat, cursive; font-size: 54px; font-weight: 700; line-height: 0.9; color: #6E0A24">4</span>
 <span style="display: block; margin-top: 8px; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 20px; color: #2A1414">C'est parti !</span>
-<span style="display: block; margin-top: 6px; font-size: 13px; line-height: 1.5">Je réalise, vous validez, je livre.</span>
+<span style="display: block; margin-top: 6px; font-size: 15px; line-height: 1.5">Je réalise, vous validez, je livre.</span>
 </div></div>
 </div>
 </section>
@@ -196,29 +228,29 @@ details.faq[open] .plus{transform:rotate(45deg)}
 <!-- À LA CARTE · MES RÉALISATIONS -->
 <section style="position: relative; overflow: hidden; background: #FFFFFF; padding: 80px 0 72px">
 <div style="max-width: 1160px; margin: 0 auto; padding: 0 32px; display: flex; align-items: flex-end; justify-content: space-between; gap: 24px">
-<h2 class="h2" style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 40px; line-height: 1.1; letter-spacing: -0.01em; color: #6E0A24">Mes réalisations</h2>
+<h2 class="h2" style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 35px; line-height: 1.1; letter-spacing: -0.01em; color: #6E0A24">Mes réalisations</h2>
 <span style="font-family: Caveat, cursive; font-size: 28px; color: #6E0A24">glissez →</span>
 </div>
 <div class="rz-track" style="margin-top: 32px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; padding-bottom: 20px">
 <div style="display: flex; gap: 24px; width: max-content; padding: 0 max(32px, calc((100vw - 1160px) / 2 + 32px))">
 <figure class="rz-item" style="flex: none; width: 320px; margin: 0; scroll-snap-align: start">
 <div role="img" aria-label="Emplacement photo de réalisation" style="aspect-ratio: 4 / 5; border-radius: 6px; background: #DCE9F5; display: flex; align-items: center; justify-content: center"><span style="font-family: Caveat, cursive; font-size: 26px; font-weight: 700; color: #6E0A24">photo</span></div>
-<figcaption style="margin-top: 12px; font-size: 13px; font-weight: 600; color: #2A1414">[Client] · identité visuelle</figcaption>
+<figcaption style="margin-top: 12px; font-size: 15px; font-weight: 600; color: #2A1414">[Client] · identité visuelle</figcaption>
 </figure><figure class="rz-item" style="flex: none; width: 320px; margin: 0; scroll-snap-align: start">
 <div role="img" aria-label="Emplacement photo de réalisation" style="aspect-ratio: 4 / 5; border-radius: 6px; background: #DCE9F5; display: flex; align-items: center; justify-content: center"><span style="font-family: Caveat, cursive; font-size: 26px; font-weight: 700; color: #6E0A24">photo</span></div>
-<figcaption style="margin-top: 12px; font-size: 13px; font-weight: 600; color: #2A1414">[Client] · affiche d'événement</figcaption>
+<figcaption style="margin-top: 12px; font-size: 15px; font-weight: 600; color: #2A1414">[Client] · affiche d'événement</figcaption>
 </figure><figure class="rz-item" style="flex: none; width: 320px; margin: 0; scroll-snap-align: start">
 <div role="img" aria-label="Emplacement photo de réalisation" style="aspect-ratio: 4 / 5; border-radius: 6px; background: #DCE9F5; display: flex; align-items: center; justify-content: center"><span style="font-family: Caveat, cursive; font-size: 26px; font-weight: 700; color: #6E0A24">photo</span></div>
-<figcaption style="margin-top: 12px; font-size: 13px; font-weight: 600; color: #2A1414">[Client] · série de posts</figcaption>
+<figcaption style="margin-top: 12px; font-size: 15px; font-weight: 600; color: #2A1414">[Client] · série de posts</figcaption>
 </figure><figure class="rz-item" style="flex: none; width: 320px; margin: 0; scroll-snap-align: start">
 <div role="img" aria-label="Emplacement photo de réalisation" style="aspect-ratio: 4 / 5; border-radius: 6px; background: #DCE9F5; display: flex; align-items: center; justify-content: center"><span style="font-family: Caveat, cursive; font-size: 26px; font-weight: 700; color: #6E0A24">photo</span></div>
-<figcaption style="margin-top: 12px; font-size: 13px; font-weight: 600; color: #2A1414">[Client] · reel</figcaption>
+<figcaption style="margin-top: 12px; font-size: 15px; font-weight: 600; color: #2A1414">[Client] · reel</figcaption>
 </figure><figure class="rz-item" style="flex: none; width: 320px; margin: 0; scroll-snap-align: start">
 <div role="img" aria-label="Emplacement photo de réalisation" style="aspect-ratio: 4 / 5; border-radius: 6px; background: #DCE9F5; display: flex; align-items: center; justify-content: center"><span style="font-family: Caveat, cursive; font-size: 26px; font-weight: 700; color: #6E0A24">photo</span></div>
-<figcaption style="margin-top: 12px; font-size: 13px; font-weight: 600; color: #2A1414">[Client] · plaquette</figcaption>
+<figcaption style="margin-top: 12px; font-size: 15px; font-weight: 600; color: #2A1414">[Client] · plaquette</figcaption>
 </figure><figure class="rz-item" style="flex: none; width: 320px; margin: 0; scroll-snap-align: start">
 <div role="img" aria-label="Emplacement photo de réalisation" style="aspect-ratio: 4 / 5; border-radius: 6px; background: #DCE9F5; display: flex; align-items: center; justify-content: center"><span style="font-family: Caveat, cursive; font-size: 26px; font-weight: 700; color: #6E0A24">photo</span></div>
-<figcaption style="margin-top: 12px; font-size: 13px; font-weight: 600; color: #2A1414">[Client] · photos produits</figcaption>
+<figcaption style="margin-top: 12px; font-size: 15px; font-weight: 600; color: #2A1414">[Client] · photos produits</figcaption>
 </figure>
 </div>
 </div>
@@ -227,8 +259,8 @@ details.faq[open] .plus{transform:rotate(45deg)}
 <!-- À LA CARTE · DEVIS -->
 <section style="position: relative; overflow: hidden; background: #6E0A24; padding: 88px 32px">
 <div style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center; color: #F1ECDF">
-<h2 class="h2" style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 40px; line-height: 1.15; color: #FFFFFF">Parlons de votre projet</h2>
-<p style="margin: 0; font-size: 13px; line-height: 1.6">Chaque demande fait l'objet d'un devis après un premier échange gratuit.</p>
+<h2 class="h2" style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 35px; line-height: 1.15; color: #FFFFFF">Parlons de votre projet</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.6">Chaque demande fait l'objet d'un devis après un premier échange gratuit.</p>
 <div style="margin-top: 8px"><a href="contact.html" style="position: relative; display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 6px; background: #A9CBEB; color: #6E0A24; font-weight: 700; font-size: 17px; text-decoration: none; transform: rotate(-1.5deg); box-shadow: 4px 4px 0 rgba(0,0,0,0.22)"><span aria-hidden="true" style="position: absolute; top: -9px; left: 50%; margin-left: -24px; width: 48px; height: 16px; background: rgba(241,236,223,0.95); transform: rotate(-5deg)"></span>Demander un devis</a></div>
 <p style="margin: 28px 0 0; font-family: Caveat, cursive; font-size: 28px; font-weight: 700; color: #A9CBEB">besoin d'un accompagnement plus complet ?</p>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px"><a href="pack-strategie.html" style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border-radius: 6px; border: 2px solid rgba(241,236,223,0.55); color: #F1ECDF; font-weight: 600; font-size: 16px; text-decoration: none"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.12em; color: #A9CBEB">PACK</span>Stratégie et mise en place</a><a href="pack-deleguer.html" style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border-radius: 6px; border: 2px solid rgba(241,236,223,0.55); color: #F1ECDF; font-weight: 600; font-size: 16px; text-decoration: none"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.12em; color: #A9CBEB">PACK</span>Déléguer</a><a href="pack-images.html" style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border-radius: 6px; border: 2px solid rgba(241,236,223,0.55); color: #F1ECDF; font-weight: 600; font-size: 16px; text-decoration: none"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.12em; color: #A9CBEB">PACK</span>Mettre en images</a></div>
@@ -239,7 +271,7 @@ details.faq[open] .plus{transform:rotate(45deg)}
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 40px">
 <img src="images/logo-clair.png" alt="La petiote com'" style="height: 72px; width: auto">
 <nav aria-label="Pied de page" style="display: flex; flex-direction: column; gap: 10px; font-size: 15px">
-<a href="index.html#besoins" style="color: #F1ECDF; text-decoration: none">Vos besoins</a>
+<a href="index.html#besoins" style="color: #F1ECDF; text-decoration: none">Les services</a>
 <a href="a-la-carte.html" style="color: #F1ECDF; text-decoration: none">À la carte</a>
 <a href="a-propos.html" style="color: #F1ECDF; text-decoration: none">À propos</a>
 <a href="contact.html" style="color: #F1ECDF; text-decoration: none">Contact</a>

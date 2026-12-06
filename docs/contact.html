@@ -36,9 +36,8 @@ a{color:#6E0A24}a:hover{color:#4A0618}
 @media (max-width: 900px){
   .g3,.g4{grid-template-columns:minmax(0,1fr) !important}
   .tile{display:none !important}
-  .hero-title{font-size:38px !important}
-  .h2{font-size:32px !important}
-  .nav-links{display:none !important}
+  .hero-title{font-size:28px !important}
+  .h2{font-size:28px !important}
 }
 @media (min-width: 901px) and (max-width: 1100px){
   .g4{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
@@ -88,7 +87,14 @@ details.faq[open] .plus{transform:rotate(45deg)}
 <div style="max-width: 1200px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
 <a href="index.html" aria-label="La petiote com', retour à l'accueil" style="display: flex"><img src="images/logo.png" alt="La petiote com'" style="height: 52px; width: auto"></a>
 <nav class="nav-links" aria-label="Navigation principale" style="display: flex; align-items: center; gap: 32px; font-size: 16px">
-<a class="nav-link" href="index.html#besoins">Vos besoins</a>
+<div class="menu-deroulant">
+<button type="button" class="nav-link menu-bouton" aria-expanded="false" aria-controls="menu-services">Les services <svg class="chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<ul class="sous-menu" id="menu-services">
+<li><a href="pack-strategie.html">Stratégie et mise en place</a></li>
+<li><a href="pack-deleguer.html">Déléguer</a></li>
+<li><a href="pack-images.html">Mettre en images</a></li>
+</ul>
+</div>
 <a class="nav-link" href="a-la-carte.html">À la carte</a>
 <a class="nav-link" href="a-propos.html">À propos</a>
 <a class="nav-link" href="contact.html">Contact</a>
@@ -101,9 +107,9 @@ details.faq[open] .plus{transform:rotate(45deg)}
 <section style="position: relative; overflow: hidden; background: #F1ECDF; padding: 72px 32px 72px">
 <div style="max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center">
 <span style="padding: 6px 14px; background: #6E0A24; color: #FFFFFF; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; border-radius: 3px">Contact</span>
-<h1 class="hero-title" style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 40px; line-height: 1.04; letter-spacing: -0.02em; color: #6E0A24">On en parle ?</h1>
+<h1 class="hero-title" style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 35px; line-height: 1.04; letter-spacing: -0.02em; color: #6E0A24">On en parle ?</h1>
 <p style="margin: 0; font-family: Caveat, cursive; font-size: 36px; font-weight: 700; line-height: 1; color: #6E0A24">le premier café est pour moi</p>
-<p style="margin: 0; max-width: 600px; font-size: 13px; line-height: 1.6">Un premier échange gratuit pour faire le point sur votre com'. Réservez un créneau, ou écrivez-nous.</p>
+<p style="margin: 0; max-width: 600px; font-size: 15px; line-height: 1.6">Un premier échange gratuit pour faire le point sur votre com'. Réservez un créneau, ou écrivez-moi.</p>
 </div>
 </section>
 <div aria-hidden="true" style="background: #F1ECDF; line-height: 0"><svg viewBox="0 0 1440 60" preserveAspectRatio="none" style="display: block; width: 100%; height: 60px"><path d="M0 30 C 240 58, 480 4, 720 30 S 1200 58, 1440 26 L1440 60 L0 60 Z" fill="#DCE9F5"></path></svg></div>
@@ -113,7 +119,7 @@ details.faq[open] .plus{transform:rotate(45deg)}
 <div style="position: relative; padding: 48px 44px 40px; background: #FFFFFF; transform: rotate(-0.5deg); box-shadow: 0 1px 2px rgba(42,20,20,0.06), 0 14px 30px rgba(42,20,20,0.12), 0 34px 70px rgba(42,20,20,0.10)">
 <svg aria-hidden="true" width="26" height="64" viewBox="0 0 26 64" style="position: absolute; top: -26px; left: 48px; transform: rotate(-6deg); z-index: 3; filter: drop-shadow(1px 2px 1px rgba(42,20,20,0.25))"><path d="M8 12 V48 a5 5 0 0 0 10 0 V9 a3.6 3.6 0 0 0 -7.2 0 V44" fill="none" stroke="#7C9CBF" stroke-width="2.6" stroke-linecap="round"></path></svg>
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #7C9CBF">Écrivez-nous</span>
-<h2 class="h2" style="margin: 6px 0 26px; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 34px; color: #6E0A24">Votre message</h2>
+<h2 class="h2" style="margin: 6px 0 26px; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 35px; color: #6E0A24">Votre message</h2>
 <form id="contact-form" style="display: grid; gap: 18px">
 <div class="g2" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px">
 <label style="display: block"><span style="display: block; margin-bottom: 6px; font-size: 14px; font-weight: 700; color: #2A1414">Nom</span><input type="text" name="nom" placeholder="Votre nom" style="width: 100%; box-sizing: border-box; min-height: 48px; padding: 12px 14px; border: 1.5px solid rgba(42,20,20,0.22); border-radius: 6px; background: #FFFFFF; font-family: Poppins, sans-serif; font-size: 16px; color: #2A1414"></label>
@@ -130,14 +136,14 @@ details.faq[open] .plus{transform:rotate(45deg)}
 <div style="position: relative; padding: 34px 30px 30px; border-radius: 6px; background: #6E0A24; color: #F1ECDF; transform: rotate(1.2deg); box-shadow: 0 1px 2px rgba(42,20,20,0.08), 0 14px 30px rgba(42,20,20,0.16)">
 <span aria-hidden="true" style="position: absolute; top: -10px; left: 50%; margin-left: -32px; width: 64px; height: 20px; background: rgba(241,236,223,0.9); transform: rotate(-4deg)"></span>
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #A9CBEB">Plutôt de vive voix ?</span>
-<h2 style="margin: 8px 0 10px; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 28px; line-height: 1.15; color: #FFFFFF">Réservez un créneau</h2>
-<p style="margin: 0 0 20px; font-size: 13px; line-height: 1.55">30 minutes, gratuites et sans engagement, pour faire le point ensemble.</p>
-<a href="mailto:?subject=Demande%20de%20rendez-vous" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 6px; background: #A9CBEB; color: #6E0A24; font-weight: 700; font-size: 16px; text-decoration: none; transform: rotate(-1.5deg); box-shadow: 4px 4px 0 rgba(0,0,0,0.22)">Choisir un créneau</a>
+<h2 style="margin: 8px 0 10px; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 35px; line-height: 1.15; color: #FFFFFF">Réservez un créneau</h2>
+<p style="margin: 0 0 20px; font-size: 15px; line-height: 1.55">30 minutes, gratuites et sans engagement, pour faire le point ensemble.</p>
+<button type="button" disabled style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 6px; background: #A9CBEB; color: #6E0A24; font-weight: 700; font-size: 16px; border: 0; font-family: inherit; opacity: 0.6; cursor: default; transform: rotate(-1.5deg); box-shadow: 4px 4px 0 rgba(0,0,0,0.22)">Bientôt disponible</button>
 </div>
 <div style="position: relative; padding: 30px 30px 26px; border-radius: 6px; background: #FFFFFF; transform: rotate(-1deg); box-shadow: 0 1px 2px rgba(42,20,20,0.06), 0 10px 24px rgba(42,20,20,0.10)">
 <svg aria-hidden="true" width="26" height="64" viewBox="0 0 26 64" style="position: absolute; top: -24px; right: 40px; transform: rotate(8deg); z-index: 3; filter: drop-shadow(1px 2px 1px rgba(42,20,20,0.25))"><path d="M8 12 V48 a5 5 0 0 0 10 0 V9 a3.6 3.6 0 0 0 -7.2 0 V44" fill="none" stroke="#7C9CBF" stroke-width="2.6" stroke-linecap="round"></path></svg>
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #6E0A24">Coordonnées</span>
-<ul style="list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 10px; font-size: 13px">
+<ul style="list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 10px; font-size: 15px">
 <li><span style="font-weight: 700">E-mail ·</span> [e-mail]</li>
 <li><span style="font-weight: 700">Téléphone ·</span> [téléphone]</li>
 <li><span style="font-weight: 700">Instagram ·</span> [Instagram]</li>
@@ -152,12 +158,23 @@ details.faq[open] .plus{transform:rotate(45deg)}
 </div>
 </div>
 </section>
+<!-- CONTACT · GALERIE PHOTOS (remplacer les images dans docs/images/galerie/) -->
+<section aria-label="Galerie photos" style="position: relative; background: #F1ECDF; padding: 56px 0">
+<div class="galerie" tabindex="0">
+<img src="images/galerie/photo-1.svg" alt="Photo provisoire 1" loading="lazy">
+<img src="images/galerie/photo-2.svg" alt="Photo provisoire 2" loading="lazy">
+<img src="images/galerie/photo-3.svg" alt="Photo provisoire 3" loading="lazy">
+<img src="images/galerie/photo-4.svg" alt="Photo provisoire 4" loading="lazy">
+<img src="images/galerie/photo-5.svg" alt="Photo provisoire 5" loading="lazy">
+<img src="images/galerie/photo-6.svg" alt="Photo provisoire 6" loading="lazy">
+</div>
+</section>
 <!-- PIED DE PAGE -->
 <footer style="background: #2A1414; padding: 56px 32px; color: #F1ECDF">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 40px">
 <img src="images/logo-clair.png" alt="La petiote com'" style="height: 72px; width: auto">
 <nav aria-label="Pied de page" style="display: flex; flex-direction: column; gap: 10px; font-size: 15px">
-<a href="index.html#besoins" style="color: #F1ECDF; text-decoration: none">Vos besoins</a>
+<a href="index.html#besoins" style="color: #F1ECDF; text-decoration: none">Les services</a>
 <a href="a-la-carte.html" style="color: #F1ECDF; text-decoration: none">À la carte</a>
 <a href="a-propos.html" style="color: #F1ECDF; text-decoration: none">À propos</a>
 <a href="contact.html" style="color: #F1ECDF; text-decoration: none">Contact</a>

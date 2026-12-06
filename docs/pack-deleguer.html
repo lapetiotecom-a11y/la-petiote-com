@@ -36,9 +36,8 @@ a{color:#6E0A24}a:hover{color:#4A0618}
 @media (max-width: 900px){
   .g3,.g4{grid-template-columns:minmax(0,1fr) !important}
   .tile{display:none !important}
-  .hero-title{font-size:38px !important}
-  .h2{font-size:32px !important}
-  .nav-links{display:none !important}
+  .hero-title{font-size:28px !important}
+  .h2{font-size:28px !important}
 }
 @media (min-width: 901px) and (max-width: 1100px){
   .g4{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
@@ -85,7 +84,14 @@ details.faq[open] .plus{transform:rotate(45deg)}
 <div style="max-width: 1200px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
 <a href="index.html" aria-label="La petiote com', retour à l'accueil" style="display: flex"><img src="images/logo.png" alt="La petiote com'" style="height: 52px; width: auto"></a>
 <nav class="nav-links" aria-label="Navigation principale" style="display: flex; align-items: center; gap: 32px; font-size: 16px">
-<a class="nav-link" href="index.html#besoins">Vos besoins</a>
+<div class="menu-deroulant">
+<button type="button" class="nav-link menu-bouton" aria-expanded="false" aria-controls="menu-services">Les services <svg class="chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<ul class="sous-menu" id="menu-services">
+<li><a href="pack-strategie.html">Stratégie et mise en place</a></li>
+<li><a href="pack-deleguer.html">Déléguer</a></li>
+<li><a href="pack-images.html">Mettre en images</a></li>
+</ul>
+</div>
 <a class="nav-link" href="a-la-carte.html">À la carte</a>
 <a class="nav-link" href="a-propos.html">À propos</a>
 <a class="nav-link" href="contact.html">Contact</a>
@@ -99,9 +105,9 @@ details.faq[open] .plus{transform:rotate(45deg)}
 <div class="split" style="max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 64px; align-items: center">
 <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 22px">
 <span style="display: flex; align-items: center; gap: 12px; width: 100%; max-width: 420px"><span style="padding: 6px 14px; background: #6E0A24; color: #FFFFFF; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; border-radius: 3px">Pack</span><span style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #6E0A24; white-space: nowrap">Déléguer</span><span aria-hidden="true" style="flex: 1; height: 2px; background: rgba(110,10,36,0.35)"></span></span>
-<h1 class="hero-title" style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 40px; line-height: 1.04; letter-spacing: -0.02em; color: #6E0A24">Vous gérez votre entreprise. On gère votre com'.</h1>
+<h1 class="hero-title" style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 35px; line-height: 1.04; letter-spacing: -0.02em; color: #6E0A24">Vous gérez votre entreprise. On gère votre com'.</h1>
 <p style="margin: 0; font-family: Caveat, cursive; font-size: 36px; font-weight: 700; line-height: 1; color: #6E0A24">On s'occupe de tout.</p>
-<p style="margin: 0; max-width: 540px; font-size: 13px; line-height: 1.5; color: #2A1414">La petiote com' devient votre service communication, chaque mois, sans que vous ayez à embaucher.</p>
+<p style="margin: 0; max-width: 540px; font-size: 15px; line-height: 1.5; color: #2A1414">La petiote com' devient votre service communication, chaque mois, sans que vous ayez à embaucher.</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 22px; margin-top: 8px">
 <a class="btn-main" href="contact.html" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 32px; border-radius: 6px; position: relative; transform: rotate(1deg); box-shadow: 4px 4px 0 rgba(42,20,20,0.18); background: #6E0A24; color: #FFFFFF; font-weight: 600; font-size: 18px; text-decoration: none"><span aria-hidden="true" style="position: absolute; top: -9px; left: 50%; margin-left: -24px; width: 48px; height: 16px; background: rgba(169,203,235,0.9); transform: rotate(-5deg)"></span>Prendre rendez-vous</a>
 </div>
@@ -122,7 +128,7 @@ details.faq[open] .plus{transform:rotate(45deg)}
 <!-- PACK · VOUS VOUS RECONNAISSEZ -->
 <section style="position: relative; overflow: hidden; background: #FFFFFF; padding: 88px 32px">
 <div style="max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 28px; text-align: center">
-<h2 style="margin: 0; text-align: center; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 40px; line-height: 1.1; letter-spacing: -0.01em; color: #6E0A24">Vous vous reconnaissez si…</h2>
+<h2 style="margin: 0; text-align: center; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 35px; line-height: 1.1; letter-spacing: -0.01em; color: #6E0A24">Vous vous reconnaissez si…</h2>
 <p style="margin: 0; font-family: Caveat, cursive; font-size: 28px; font-weight: 700; color: #6E0A24">cliquez sur une carte pour voir notre réponse</p>
 <div class="g4" style="width: 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px">
 
@@ -165,31 +171,31 @@ details.faq[open] .plus{transform:rotate(45deg)}
 <!-- PACK · CE QU'ON FAIT -->
 <section style="position: relative; overflow: hidden; background: #F1ECDF; padding: 88px 32px">
 <div style="max-width: 1000px; margin: 0 auto; display: flex; flex-direction: column; gap: 52px">
-<h2 class="h2" style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 40px; line-height: 1.1; letter-spacing: -0.01em; color: #6E0A24;">Ce qu'on fait ensemble</h2>
+<h2 class="h2" style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 35px; line-height: 1.1; letter-spacing: -0.01em; color: #6E0A24;">Ce qu'on fait ensemble</h2>
 <div class="g2p" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 36px">
 <div class="polaroid" style="position: relative; padding: 30px 30px 28px; border-radius: 6px; background: #FFFFFF; transform: rotate(-1deg); box-shadow: 0 1px 2px rgba(42,20,20,0.06), 0 12px 28px rgba(42,20,20,0.10), 0 30px 60px rgba(42,20,20,0.06); display: flex; flex-direction: column; gap: 10px">
 <svg aria-hidden="true" width="26" height="64" viewBox="0 0 26 64" style="position: absolute; top: -24px; left: 28px; transform: rotate(6.0deg); z-index: 3; filter: drop-shadow(1px 2px 1px rgba(42,20,20,0.25))"><path d="M8 12 V48 a5 5 0 0 0 10 0 V9 a3.6 3.6 0 0 0 -7.2 0 V44" fill="none" stroke="#7C9CBF" stroke-width="2.6" stroke-linecap="round"></path></svg>
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #6E0A24">01 / Réseaux</span>
-<h3 style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 24px; color: #2A1414">Réseaux sociaux</h3>
-<p style="margin: 0; font-size: 13px; line-height: 1.6; color: #2A1414">Ligne éditoriale, création et publication des posts, vidéos courtes.</p>
+<h3 style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 35px; color: #2A1414">Réseaux sociaux</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #2A1414">Ligne éditoriale, création et publication des posts, vidéos courtes.</p>
 </div>
 <div class="polaroid" style="position: relative; padding: 30px 30px 28px; border-radius: 6px; background: #FFFFFF; transform: rotate(0.8deg); box-shadow: 0 1px 2px rgba(42,20,20,0.06), 0 12px 28px rgba(42,20,20,0.10), 0 30px 60px rgba(42,20,20,0.06); display: flex; flex-direction: column; gap: 10px">
 <span aria-hidden="true" style="position: absolute; top: -10px; left: 50%; margin-left: -32px; width: 64px; height: 20px; background: rgba(169,203,235,0.9); transform: rotate(4deg)"></span>
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #6E0A24">02 / CRÉATION</span>
-<h3 style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 24px; color: #2A1414">Production graphique</h3>
-<p style="margin: 0; font-size: 13px; line-height: 1.6; color: #2A1414">Tous vos besoins digitaux ou print (Flyers, catalogue, mise à jour web...)</p>
+<h3 style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 35px; color: #2A1414">Production graphique</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #2A1414">Tous vos besoins digitaux ou print (Flyers, catalogue, mise à jour web...)</p>
 </div>
 <div class="polaroid" style="position: relative; padding: 30px 30px 28px; border-radius: 6px; background: #FFFFFF; transform: rotate(0.6deg); box-shadow: 0 1px 2px rgba(42,20,20,0.06), 0 12px 28px rgba(42,20,20,0.10), 0 30px 60px rgba(42,20,20,0.06); display: flex; flex-direction: column; gap: 10px">
 <svg aria-hidden="true" width="26" height="64" viewBox="0 0 26 64" style="position: absolute; top: -24px; left: 28px; transform: rotate(-3.5999999999999996deg); z-index: 3; filter: drop-shadow(1px 2px 1px rgba(42,20,20,0.25))"><path d="M8 12 V48 a5 5 0 0 0 10 0 V9 a3.6 3.6 0 0 0 -7.2 0 V44" fill="none" stroke="#7C9CBF" stroke-width="2.6" stroke-linecap="round"></path></svg>
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #6E0A24">03 / Pilotage</span>
-<h3 style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 24px; color: #2A1414">Pilotage</h3>
-<p style="margin: 0; font-size: 13px; line-height: 1.6; color: #2A1414">On coordonne vos prestataires : imprimeur, web, photo.</p>
+<h3 style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 35px; color: #2A1414">Pilotage</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #2A1414">On coordonne vos prestataires : imprimeur, web, photo.</p>
 </div>
 <div class="polaroid" style="position: relative; padding: 30px 30px 28px; border-radius: 6px; background: #FFFFFF; transform: rotate(-0.8deg); box-shadow: 0 1px 2px rgba(42,20,20,0.06), 0 12px 28px rgba(42,20,20,0.10), 0 30px 60px rgba(42,20,20,0.06); display: flex; flex-direction: column; gap: 10px">
 <span aria-hidden="true" style="position: absolute; top: -10px; left: 50%; margin-left: -32px; width: 64px; height: 20px; background: rgba(169,203,235,0.9); transform: rotate(4deg)"></span>
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #6E0A24">04 / Suivi</span>
-<h3 style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 24px; color: #2A1414">Suivi</h3>
-<p style="margin: 0; font-size: 13px; line-height: 1.6; color: #2A1414">Un point chaque mois, le bilan des résultats et les ajustements.</p>
+<h3 style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 35px; color: #2A1414">Suivi</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #2A1414">Un point chaque mois, le bilan des résultats et les ajustements.</p>
 </div>
 </div>
 </div>
@@ -200,14 +206,14 @@ details.faq[open] .plus{transform:rotate(45deg)}
 <section style="position: relative; overflow: hidden; background: #FFFFFF; padding: 88px 32px">
 <div class="split" style="max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; align-items: center">
 <div style="display: flex; flex-direction: column; gap: 18px">
-<h2 class="h2" style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 40px; line-height: 1.1; letter-spacing: -0.01em; color: #6E0A24">Ce que vous recevez</h2>
-<p style="margin: 0; font-size: 13px; line-height: 1.6; color: #2A1414">Des livrables concrets, que vous pouvez utiliser tout de suite.</p>
+<h2 class="h2" style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 35px; line-height: 1.1; letter-spacing: -0.01em; color: #6E0A24">Ce que vous recevez</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #2A1414">Des livrables concrets, que vous pouvez utiliser tout de suite.</p>
 <span style="font-family: Caveat, cursive; font-size: 30px; font-weight: 700; color: #6E0A24; transform: rotate(-3deg); align-self: flex-start">votre com', noir sur blanc</span>
 </div>
 <div style="position: relative; padding: 40px 40px 28px; border-radius: 4px; background: #FFFFFF; transform: rotate(1.5deg); box-shadow: 0 1px 2px rgba(42,20,20,0.06), 0 14px 30px rgba(42,20,20,0.12), 0 32px 64px rgba(42,20,20,0.07); background-image: linear-gradient(90deg, transparent 54px, rgba(110,10,36,0.18) 54px, rgba(110,10,36,0.18) 56px, transparent 56px)">
 <svg aria-hidden="true" width="30" height="72" viewBox="0 0 26 64" style="position: absolute; top: -30px; left: 40px; transform: rotate(-6deg); z-index: 3; filter: drop-shadow(1px 2px 1px rgba(42,20,20,0.25))"><path d="M8 12 V48 a5 5 0 0 0 10 0 V9 a3.6 3.6 0 0 0 -7.2 0 V44" fill="none" stroke="#7C9CBF" stroke-width="2.6" stroke-linecap="round"></path></svg>
 <span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #6E0A24; padding-left: 28px">Pack déléguer · livrables</span>
-<ul style="margin: 12px 0 0; padding: 0 0 0 28px; list-style: none"><li style="display: flex; gap: 14px; align-items: flex-start; padding: 14px 0; border-bottom: 1px dashed rgba(110,10,36,0.25)"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" style="flex: 0 0 auto; margin-top: 2px"><rect x="2" y="2" width="22" height="22" rx="4" fill="none" stroke="#6E0A24" stroke-width="2"></rect><path d="M7 13.5 L11.5 18 L20 7" fill="none" stroke="#6E0A24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"></path></svg><span style="font-size: 13px; line-height: 1.5; color: #2A1414"><strong style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800">Vos posts et vidéos courtes</strong> : créés et publiés chaque mois.</span></li><li style="display: flex; gap: 14px; align-items: flex-start; padding: 14px 0; border-bottom: 1px dashed rgba(110,10,36,0.25)"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" style="flex: 0 0 auto; margin-top: 2px"><rect x="2" y="2" width="22" height="22" rx="4" fill="none" stroke="#6E0A24" stroke-width="2"></rect><path d="M7 13.5 L11.5 18 L20 7" fill="none" stroke="#6E0A24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"></path></svg><span style="font-size: 13px; line-height: 1.5; color: #2A1414"><strong style="font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-weight: 800">Des contenus</strong>&nbsp;: web, flyer, cartes, affiches...</span></li><li style="display: flex; gap: 14px; align-items: flex-start; padding: 14px 0; border-bottom: 1px dashed rgba(110,10,36,0.25)"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" style="flex: 0 0 auto; margin-top: 2px"><rect x="2" y="2" width="22" height="22" rx="4" fill="none" stroke="#6E0A24" stroke-width="2"></rect><path d="M7 13.5 L11.5 18 L20 7" fill="none" stroke="#6E0A24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"></path></svg><span style="font-size: 13px; line-height: 1.5; color: #2A1414"><strong style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800">Un bilan mensuel</strong> : vos résultats, ce qui marche, ce qu'on ajuste.</span></li><li style="display: flex; gap: 14px; align-items: flex-start; padding: 14px 0; border-bottom: 1px dashed rgba(110,10,36,0.25)"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" style="flex: 0 0 auto; margin-top: 2px"><rect x="2" y="2" width="22" height="22" rx="4" fill="none" stroke="#6E0A24" stroke-width="2"></rect><path d="M7 13.5 L11.5 18 L20 7" fill="none" stroke="#6E0A24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"></path></svg><span style="font-size: 13px; line-height: 1.5; color: #2A1414"><span style="font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-weight: 800">Un seul interlocuteur</span> : on coordonne vos prestataires à votre place.</span></li><li style="display: flex; gap: 14px; align-items: flex-start; padding: 14px 0; border-bottom: 1px dashed rgba(110,10,36,0.25)"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" style="flex: 0 0 auto; margin-top: 2px"><rect x="2" y="2" width="22" height="22" rx="4" fill="none" stroke="#6E0A24" stroke-width="2"></rect><path d="M7 13.5 L11.5 18 L20 7" fill="none" stroke="#6E0A24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"></path></svg><span style="font-size: 13px; line-height: 1.5; color: #2A1414"><strong style="font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-weight: 800">Votre validation avant publication</strong> : vous gardez la main sur tout.</span></li></ul>
+<ul style="margin: 12px 0 0; padding: 0 0 0 28px; list-style: none"><li style="display: flex; gap: 14px; align-items: flex-start; padding: 14px 0; border-bottom: 1px dashed rgba(110,10,36,0.25)"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" style="flex: 0 0 auto; margin-top: 2px"><rect x="2" y="2" width="22" height="22" rx="4" fill="none" stroke="#6E0A24" stroke-width="2"></rect><path d="M7 13.5 L11.5 18 L20 7" fill="none" stroke="#6E0A24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"></path></svg><span style="font-size: 15px; line-height: 1.5; color: #2A1414"><strong style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800">Vos posts et vidéos courtes</strong> : créés et publiés chaque mois.</span></li><li style="display: flex; gap: 14px; align-items: flex-start; padding: 14px 0; border-bottom: 1px dashed rgba(110,10,36,0.25)"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" style="flex: 0 0 auto; margin-top: 2px"><rect x="2" y="2" width="22" height="22" rx="4" fill="none" stroke="#6E0A24" stroke-width="2"></rect><path d="M7 13.5 L11.5 18 L20 7" fill="none" stroke="#6E0A24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"></path></svg><span style="font-size: 15px; line-height: 1.5; color: #2A1414"><strong style="font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-weight: 800">Des contenus</strong>&nbsp;: web, flyer, cartes, affiches...</span></li><li style="display: flex; gap: 14px; align-items: flex-start; padding: 14px 0; border-bottom: 1px dashed rgba(110,10,36,0.25)"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" style="flex: 0 0 auto; margin-top: 2px"><rect x="2" y="2" width="22" height="22" rx="4" fill="none" stroke="#6E0A24" stroke-width="2"></rect><path d="M7 13.5 L11.5 18 L20 7" fill="none" stroke="#6E0A24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"></path></svg><span style="font-size: 15px; line-height: 1.5; color: #2A1414"><strong style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800">Un bilan mensuel</strong> : vos résultats, ce qui marche, ce qu'on ajuste.</span></li><li style="display: flex; gap: 14px; align-items: flex-start; padding: 14px 0; border-bottom: 1px dashed rgba(110,10,36,0.25)"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" style="flex: 0 0 auto; margin-top: 2px"><rect x="2" y="2" width="22" height="22" rx="4" fill="none" stroke="#6E0A24" stroke-width="2"></rect><path d="M7 13.5 L11.5 18 L20 7" fill="none" stroke="#6E0A24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"></path></svg><span style="font-size: 15px; line-height: 1.5; color: #2A1414"><span style="font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-weight: 800">Un seul interlocuteur</span> : on coordonne vos prestataires à votre place.</span></li><li style="display: flex; gap: 14px; align-items: flex-start; padding: 14px 0; border-bottom: 1px dashed rgba(110,10,36,0.25)"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" style="flex: 0 0 auto; margin-top: 2px"><rect x="2" y="2" width="22" height="22" rx="4" fill="none" stroke="#6E0A24" stroke-width="2"></rect><path d="M7 13.5 L11.5 18 L20 7" fill="none" stroke="#6E0A24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"></path></svg><span style="font-size: 15px; line-height: 1.5; color: #2A1414"><strong style="font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-weight: 800">Votre validation avant publication</strong> : vous gardez la main sur tout.</span></li></ul>
 </div>
 </div>
 </section>
@@ -220,9 +226,9 @@ details.faq[open] .plus{transform:rotate(45deg)}
 <!-- PACK · TARIF -->
 <section style="position: relative; overflow: hidden; background: #6E0A24; padding: 88px 32px">
 <div style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center; color: #F1ECDF">
-<h2 class="h2" style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 40px; line-height: 1.15; color: #FFFFFF">Un tarif ajusté à votre situation</h2>
-<p style="margin: 0; font-size: 13px; line-height: 1.6">Le montant dépend du volume de contenus et du temps nécessaire chaque mois, de 1 à 2 jours d'activité par semaine.</p>
-<span style="display: inline-block; padding: 8px 18px; border: 2px dashed rgba(241,236,223,0.6); border-radius: 6px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em; color: #F1ECDF">À titre indicatif : à partir de 1 290 € par mois</span>
+<h2 class="h2" style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 35px; line-height: 1.15; color: #FFFFFF">Un tarif ajusté à votre situation</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.6">Le montant dépend du volume de contenus et du temps nécessaire chaque mois, de 1 à 2 jours d'activité par semaine.</p>
+<span style="display: inline-block; padding: 8px 18px; border: 2px dashed rgba(241,236,223,0.6); border-radius: 6px; font-size: 15px; font-weight: 600; letter-spacing: 0.02em; color: #F1ECDF">À titre indicatif : à partir de 1 290 € par mois</span>
 <p style="margin: 0; font-family: Caveat, cursive; font-size: 28px; font-weight: 700; color: #A9CBEB">engagement de 2 mois minimum, premier échange gratuit</p>
 <div style="margin-top: 8px"><a href="contact.html" style="position: relative; display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 6px; background: #A9CBEB; color: #6E0A24; font-weight: 700; font-size: 17px; text-decoration: none; transform: rotate(-1.5deg); box-shadow: 4px 4px 0 rgba(0,0,0,0.25)"><span aria-hidden="true" style="position: absolute; top: -9px; left: 50%; margin-left: -24px; width: 48px; height: 16px; background: rgba(241,236,223,0.95); transform: rotate(-5deg)"></span>Réserver mon échange</a></div>
 </div>
@@ -233,7 +239,7 @@ details.faq[open] .plus{transform:rotate(45deg)}
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 40px">
 <img src="images/logo-clair.png" alt="La petiote com'" style="height: 72px; width: auto">
 <nav aria-label="Pied de page" style="display: flex; flex-direction: column; gap: 10px; font-size: 15px">
-<a href="index.html#besoins" style="color: #F1ECDF; text-decoration: none">Vos besoins</a>
+<a href="index.html#besoins" style="color: #F1ECDF; text-decoration: none">Les services</a>
 <a href="a-la-carte.html" style="color: #F1ECDF; text-decoration: none">À la carte</a>
 <a href="a-propos.html" style="color: #F1ECDF; text-decoration: none">À propos</a>
 <a href="contact.html" style="color: #F1ECDF; text-decoration: none">Contact</a>

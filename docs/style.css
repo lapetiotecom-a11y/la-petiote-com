@@ -9,3 +9,38 @@ body, button, input, select, textarea { font-family: Poppins, sans-serif; }
 .reseaux a { display: inline-flex; color: #F1ECDF; opacity: 0.85; transition: opacity .2s ease, color .2s ease; }
 .reseaux a:hover, .reseaux a:focus-visible { opacity: 1; color: #A9CBEB; }
 .reseaux svg { width: 24px; height: 24px; display: block; }
+
+/* Titres un peu plus petits sur mobile */
+@media (max-width: 900px) {
+  h1, h2, h3 { font-size: 28px !important; }
+}
+
+/* Menu déroulant « Les services » */
+.menu-deroulant { position: relative; }
+.menu-bouton { display: inline-flex; align-items: center; gap: 6px; padding: 0; border: 0; background: none; font: inherit; font-weight: 500; color: #2A1414; cursor: pointer; }
+.menu-bouton:hover, .menu-deroulant.ouvert .menu-bouton { color: #6E0A24; }
+.menu-bouton .chevron { transition: transform .2s ease; }
+.menu-deroulant.ouvert .chevron { transform: rotate(180deg); }
+.sous-menu { display: none; position: absolute; top: calc(100% + 12px); left: -18px; z-index: 30; min-width: 260px; margin: 0; padding: 8px 0; list-style: none; background: #FFFFFF; border-radius: 8px; box-shadow: 0 2px 4px rgba(42,20,20,0.08), 0 16px 32px rgba(42,20,20,0.14); }
+.sous-menu::before { content: ""; position: absolute; left: 0; right: 0; top: -14px; height: 14px; } /* pont pour garder le survol */
+.menu-deroulant.ouvert .sous-menu { display: block; }
+.sous-menu a { display: block; padding: 10px 18px; color: #2A1414; text-decoration: none; font-size: 15px; font-weight: 500; }
+.sous-menu a:hover, .sous-menu a:focus-visible { background: #F1ECDF; color: #6E0A24; }
+
+/* Menu visible aussi sur mobile, sur sa propre ligne */
+@media (max-width: 900px) {
+  header > div { padding-left: 16px !important; padding-right: 16px !important; }
+  .nav-links { order: 3; width: 100%; flex-wrap: wrap; justify-content: center; gap: 8px 14px !important; font-size: 14px !important; }
+  .sous-menu { left: 0; min-width: 240px; }
+}
+
+/* Galerie photos (page Contact) */
+.galerie { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 max(32px, calc((100% - 1160px) / 2)) 14px; scroll-padding-left: max(32px, calc((100% - 1160px) / 2)); cursor: grab; scrollbar-width: thin; scrollbar-color: #6E0A24 transparent; }
+.galerie::-webkit-scrollbar { height: 6px; }
+.galerie::-webkit-scrollbar-thumb { background: #6E0A24; border-radius: 3px; }
+.galerie img { flex: 0 0 auto; height: 340px; width: auto; border-radius: 10px; scroll-snap-align: start; user-select: none; -webkit-user-drag: none; }
+.galerie.glisse { cursor: grabbing; scroll-snap-type: none; }
+@media (max-width: 900px) {
+  .galerie { padding: 0 16px 12px; scroll-padding-left: 16px; }
+  .galerie img { height: 240px; }
+}
