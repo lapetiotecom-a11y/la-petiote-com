@@ -12,7 +12,7 @@ body, button, input, select, textarea { font-family: Poppins, sans-serif; }
 
 /* Titres un peu plus petits sur mobile */
 @media (max-width: 900px) {
-  h1, h2, h3 { font-size: 28px !important; }
+  h1, h2 { font-size: 28px !important; }
 }
 
 /* Menu déroulant « Les services » */
