@@ -1,14 +1,12 @@
 // Coordonnées utilisées par le formulaire de contact.
 // Remplacez l'adresse ci-dessous par la vôtre.
-var EMAIL_CONTACT = "contact@exemple.fr";
+var EMAIL_CONTACT = "lapetiotecom@gmail.com";
 
 // Liens des icônes réseaux sociaux du pied de page (toutes les pages).
-// Remplacez "#linkedin", "#instagram" et "#facebook" par les vraies adresses,
-// par exemple "https://www.instagram.com/lapetiotecom/".
 var RESEAUX = {
-  linkedin: "#linkedin",
-  instagram: "#instagram",
-  facebook: "#facebook"
+  linkedin: "https://www.linkedin.com/in/am%C3%A9lie-parize-374484182/",
+  instagram: "https://www.instagram.com/lapetiotecom/",
+  facebook: "https://www.facebook.com/lapetiotecom"
 };
 
 document.querySelectorAll("[data-reseau]").forEach(function (a) {
